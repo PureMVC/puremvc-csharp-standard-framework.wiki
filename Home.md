@@ -9,3 +9,11 @@ Production - [Version 3.1](https://github.com/PureMVC/puremvc-csharp-standard-fr
 
 ## Platforms / Technologies
 * [C#](http://en.wikipedia.org/wiki/C_Sharp_(programming_language\))
+* Microsoft .NET Framework 2.0, 3.0, 3.5
+* Microsoft  WPF 3.0, 4.0
+* Microsoft .NET Compact Framework 2.0, 3.0, 3.5
+* Microsoft  Silverlight 2.0, 3.0, 4.0
+* Microsoft  Windows Mobile 5.0, 6.0
+* Microsoft  Pocket PC (Windows Mobile 6)
+* Microsoft  SmartPhone (Windows Mobile 5)
+* Microsoft  Windows CE 5.0
