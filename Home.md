@@ -5,6 +5,7 @@ Unit tests are included for VS2005 using NUnit Lite, and in the new style for VS
 
 * [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/CSharp/standard/&desc=PureMVC%20API%20Docs:%20PureMVC%20Standard%20for%20C Sharp)
 * [Discussion](http://forums.puremvc.org/index.php?board=72.0)
+* [Demo:Employee Admin](https://github.com/PureMVC/puremvc-csharp-demo-wpf-employeeadmin/wiki)
 
 ## Status
 Production - [Version 3.1](https://github.com/PureMVC/puremvc-csharp-standard-framework/blob/master/version.txt)
