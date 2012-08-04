@@ -8,4 +8,4 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 Production - [Version 1.0](https://github.com/PureMVC/puremvc-csharp-standard-framework/blob/master/version.txt)
 
 ## Platforms / Technologies
-* [C#](http://en.wikipedia.org/wiki/C_Sharp_(programming_language))
+* [C#](http://en.wikipedia.org/wiki/C_Sharp_(programming_language\))
