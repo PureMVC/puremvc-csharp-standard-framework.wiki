@@ -1,5 +1,5 @@
 ## [PureMVC](http://puremvc.github.com/) C# Standard Framework
-PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a C# port of the AS3 reference implementation of the Standard Version. 
+PureMVC is a lightweight framework for creating applications based upon the classic Model-View-Controller design meta-pattern. This is a C# port of the [AS3 reference implementation of the Standard Version](https://github.com/PureMVC/puremvc-as3-standard-framework/wiki). 
 
 Unit tests are included for VS2005 using NUnit Lite, and in the new style for VS2008 Pro with code coverage.
 
